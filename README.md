@@ -20,21 +20,26 @@ grading and termination.**
 
 ## Demo videos
 
-- [Download the short walkthrough (2:47)](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-short.mp4) · 5 MiB
+### Short walkthrough (2:47)
 
-  [![Short walkthrough thumbnail showing the production survey analysis agent title card](docs/images/survey-agent-demo-short.jpg)](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-short.mp4)
+See the agent answer a question about a synthetic coffee survey, show its tool calls,
+and render the result as a chart. The video closes with a quick explanation of how
+targeted tests and independent grading check fixes before release.
 
-  See the agent answer a question about a synthetic coffee survey, show its tool calls,
-  and render the result as a chart. The video closes with a quick explanation of how
-  targeted tests and independent grading check fixes before release.
-- [Download the full walkthrough (9:44)](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-full.mp4) · 440 MiB
+https://github.com/user-attachments/assets/5cfb72e8-e513-453c-964f-0b5a4881eacf
 
-  [![Full walkthrough thumbnail showing the browser demo and synthetic coffee survey results](docs/images/survey-agent-demo-full.jpg)](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-full.mp4)
+[Download original MP4](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-short.mp4) · 5 MiB
 
-  Follow the agent's LangGraph design, read-only PostgreSQL queries, and tool traces
-  through a terminal run and a multi-turn browser demo. The final segment explains
-  how discrimination, fix, and regression probes diagnose failures and verify
-  patches, and how trace comparison and contract review grade the results.
+### Full walkthrough (9:44)
+
+Follow the agent's LangGraph design, read-only PostgreSQL queries, and tool traces
+through a terminal run and a multi-turn browser demo. The final segment explains
+how discrimination, fix, and regression probes diagnose failures and verify
+patches, and how trace comparison and contract review grade the results.
+
+https://github.com/user-attachments/assets/0d189d45-2091-4a10-be41-8a0c1e32893f
+
+[Download original MP4](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-full.mp4) · 440 MiB
 
 ---
 
