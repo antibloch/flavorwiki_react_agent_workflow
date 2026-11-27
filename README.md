@@ -18,6 +18,13 @@ grading and termination.**
 
 ---
 
+## Demo videos
+
+- [Download the short walkthrough (2:47)](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-short.mp4) · 5 MiB
+- [Download the full walkthrough (9:44)](https://github.com/antibloch/flavorwiki_react_agent_workflow/releases/download/survey-agent-demos/survey-agent-demo-full.mp4) · 440 MiB
+
+---
+
 ## 1. What the agent can do
 
 - Answer survey questions through **read-only PostgreSQL queries** (guarded `SELECT`/`WITH` only).
